@@ -7,5 +7,6 @@ This section will walk you through the first steps.
 ### The installation wizard
 ## Getting started with the software
 ## The first project
-# Advanced 
+# Advanced
+A section for users who would like to learn about the advanced features of the software.
 # Link to a video tutorial
