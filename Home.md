@@ -1,1 +1,11 @@
-Welcome to the TechWriting_Portfolio wiki!
+This is the first page of a portfolio and should have at least some introductory text. Here are some headers:
+
+# First steps
+This section will walk you through the first steps.
+## Installing the software
+### Downloading the software from the developer's website
+### The installation wizard
+## Getting started with the software
+## The first project
+# Advanced 
+# Link to a video tutorial
