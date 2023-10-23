@@ -1,4 +1,8 @@
-This is the first page of a portfolio and should have at least some introductory text. Here are some headers:
+This is the first page of a portfolio and should have at least some introductory text.
+
+![An image of a bird.](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Image20231023192536.jpg)
+
+Here are some headers:
 
 # First steps
 This section will walk you through the first steps.
