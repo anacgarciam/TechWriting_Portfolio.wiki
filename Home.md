@@ -3,8 +3,14 @@ This is the first page of a portfolio and should have at least some introductory
 # First steps
 This section will walk you through the first steps.
 
-| col1 | col2| col3 |
---- | --- | ---
+Your computer should meet the following requirements:
+
+| Processor | 1 gigahertz (GHz) or faster |
+| --- | --- |
+| Memory | 4 gigabytes (GB) or greater. |
+| Storage | 64 GB or greater available disk space |
+| Graphics card | Compatible with DirectX 12 or later, with a WDDM 2.0 driver. |
+
 ## Installing the software
 ### Downloading the software from the developer's website
 ### The installation wizard
