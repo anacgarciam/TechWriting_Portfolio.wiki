@@ -32,3 +32,9 @@ This section will walk you through the first steps.
 # Advanced
 A section for users who would like to learn about the advanced features of the software.
 # Link to a video tutorial
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=RiRNmhTFnQk">
+          <img src="https://img.youtube.com/vi/RiRNmhTFnQk/0.jpg" style="width:100%;">
+      </a>
+</div>
