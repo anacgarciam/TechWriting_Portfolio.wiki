@@ -2,6 +2,8 @@ This is the first page of a portfolio and should have at least some introductory
 
 ![An image of a bird.](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Image20231023192536.jpg)
 
+Feel free to [contact me](mailto:anatechwriting@gmail.com)!
+
 Here are some headers:
 
 # System requirements
