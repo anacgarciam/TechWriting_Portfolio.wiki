@@ -5,8 +5,9 @@ This section will walk you through the first steps.
 
 Your computer should meet the following requirements:
 
-| Processor | 1 gigahertz (GHz) or faster |
+| Category | Requirement |
 | --- | --- |
+| Processor | 1 gigahertz (GHz) or faster |
 | Memory | 4 gigabytes (GB) or greater. |
 | Storage | 64 GB or greater available disk space |
 | Graphics card | Compatible with DirectX 12 or later, with a WDDM 2.0 driver. |
