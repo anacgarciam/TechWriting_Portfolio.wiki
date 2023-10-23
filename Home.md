@@ -4,7 +4,11 @@ This is the first page of a portfolio and should have at least some introductory
 
 Feel free to [contact me](mailto:anatechwriting@gmail.com)!
 
-Here are some headers:
+# Table of Contents
+1. [System requirements](#system-requirements)
+2. [First steps](#first-steps)
+3. [Advanced](#advanced)
+4. [Link to a video tutorial](#link-to-a-video-tutorial)
 
 # System requirements
 
