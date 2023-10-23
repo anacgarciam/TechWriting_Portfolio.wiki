@@ -4,8 +4,7 @@ This is the first page of a portfolio and should have at least some introductory
 
 Here are some headers:
 
-# First steps
-This section will walk you through the first steps.
+# System requirements
 
 Your computer should meet the following requirements:
 
@@ -15,6 +14,9 @@ Your computer should meet the following requirements:
 | Memory | 4 gigabytes (GB) or greater. |
 | Storage | 64 GB or greater available disk space |
 | Graphics card | Compatible with DirectX 12 or later, with a WDDM 2.0 driver. |
+
+# First steps
+This section will walk you through the first steps.
 
 ## Installing the software
 ### Downloading the software from the developer's website
