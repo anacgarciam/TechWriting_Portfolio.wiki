@@ -2,6 +2,9 @@ This is the first page of a portfolio and should have at least some introductory
 
 # First steps
 This section will walk you through the first steps.
+
+| col1 | col2| col3 |
+--- | --- | ---
 ## Installing the software
 ### Downloading the software from the developer's website
 ### The installation wizard
