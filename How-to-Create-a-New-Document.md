@@ -10,6 +10,3 @@ You should have Microsoft Word installed on your computer.
 Your document is created, and you're ready to write!
 
 ![](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Word_blankdoc.png)
-
-### Example
-_I've already shown the example on the previous headings, is that okay? :)_
