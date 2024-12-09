@@ -1,4 +1,4 @@
-Welcome to my software documentation portfolio. In the following pages, you can read the sample documentation I wrote for the browser version of Splitwise. Feel free to [contact me](mailto:anathetechwriter@gmail.com)!
+Welcome to my software documentation portfolio. In the following pages, you can read my sample documentation for the browser version of Splitwise. Feel free to [contact me](mailto:anathetechwriter@gmail.com)!
 
 You can also take a look at my [sample API documentation](https://app.swaggerhub.com/apis/ANATHETECHWRITER/Sample_API/1.0.0) (in progress).
 
@@ -13,4 +13,5 @@ Do one of the following options:
 1. Click this [hyperlink](http://www.splitwise.com/) to go to the Splitwise website.
 2. Type [www.splitwise.com](http://www.splitwise.com/) manually in your browser bar.
 3. Go to Google, Bing or other search engines and search for “Splitwise”.
-You will see the Splitwise main page (screenshot).
+
+You will see the Splitwise main page:
