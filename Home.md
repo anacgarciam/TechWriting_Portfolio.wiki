@@ -15,4 +15,4 @@ Do one of the following options:
 3. Go to Google, Bing or other search engines and search for “Splitwise”.
 
 You will see the Splitwise home page:
-![Splitwise home page](Splitwise_beforelogin.png)
+![Splitwise home page](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_beforelogin.png)
