@@ -16,3 +16,18 @@ Do one of the following options:
 
 You will see the Splitwise home page:
 ![Splitwise home page](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_beforelogin.png)
+
+# Creating a Splitwise account
+
+To create a Splitwise account, you will need an e-mail address, and you’ll also have to open the Splitwise website. Once you see the Splitwise website, follow these steps:
+1. Click the “Sign up” button. There are two options: One button on the top right of the screen, and a bigger one on the lower left side. You will see a screen where you can enter your personal information.
+![Sign up on Splitwise](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_signup.png)
+2. Now you can start to enter your information: Name, email address and password.
+![Enter your personal details to create a Splitwise account](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_newaccount2.png)
+3. Check the box under the password field (see the red checkmark on the screenshot below) to prove you’re not a robot.
+![Splitwise clear captcha](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_newaccount_datasignmeup.png)
+4. Click “Sign me up!” You will see a welcome screen. You have successfully created your account.
+5. Now, you can choose between adding your apartment (link), adding a group trip (link), or skipping setup for now.
+![Splitwise welcome screen](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_welcome.png)
+
+# Logging on to Splitwise
