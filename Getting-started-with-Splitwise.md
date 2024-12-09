@@ -31,8 +31,8 @@ To create a Splitwise account, you will need an e-mail address, and you’ll als
 
 # Logging on to Splitwise
 1. Go to the [Splitwise website](http://www.splitwise.com/), [www.splitwise.com](http://www.splitwise.com/).
-2. Once you see the Splitwise website (see screenshot), click the “Log in” on the top right side of the screen
-![Logging on to Splitwise](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_login.png).
+2. Once you see the Splitwise website (see screenshot), click the “Log in” button on the top right side of the screen.
+![Logging on to Splitwise](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_login.png)
 3. Enter your email address and password in the corresponding fields. 
 4. Check the box under the password field (see the green checkmark on the screenshot below) to prove you’re not a robot.
 ![Splitwise login captcha](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_logininterface_captcha.png)
