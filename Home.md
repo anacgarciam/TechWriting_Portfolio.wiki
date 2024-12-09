@@ -1,8 +1,8 @@
-This is the first page of a portfolio and should have at least some introductory text.
+Welcome to my software documentation portfolio. In the following pages, you can read the sample documentation I wrote for the browser version of Splitwise.
 
-![An image of a bird.](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Image20231023192536.jpg)
+Feel free to [contact me](mailto:anathetechwriter@gmail.com)!
 
-Feel free to [contact me](mailto:anatechwriting@gmail.com)!
+You can also take a look at my [sample API documentation](https://app.swaggerhub.com/apis/ANATHETECHWRITER/Sample_API/1.0.0) (in progress).
 
 # Table of Contents
 1. [System requirements](#system-requirements)
