@@ -14,4 +14,5 @@ Do one of the following options:
 2. Type [www.splitwise.com](http://www.splitwise.com/) manually in your browser bar.
 3. Go to Google, Bing or other search engines and search for “Splitwise”.
 
-You will see the Splitwise main page:
+You will see the Splitwise home page:
+![Splitwise home page](Splitwise_beforelogin.png)
