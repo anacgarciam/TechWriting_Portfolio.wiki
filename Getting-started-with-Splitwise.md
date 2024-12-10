@@ -27,10 +27,20 @@ To create a Splitwise account, you will need an e-mail address, and you’ll als
 ![Splitwise welcome screen](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_welcome.png)
 
 # Creating a group on Splitwise
-If you have just created your account and have no content, you will see the following welcome screen. To start creating your group, click "Add your apartment" or "Add a group trip".
+a) If you have just created your account and have no content, you will see the following welcome screen. To start creating your group, click "Add your apartment" or "Add a group trip".
 ![Splitwise welcome screen](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_welcome.png)
 
-If you already have one or more groups and wish to create a new one, https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_breakfast%20club_new%20group.png 
+b) If you already have one or more groups and wish to create a new one, click **+add** next to the Groups menu on the left side of the interface.
+![Creating an extra group](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_breakfast%20club_new%20group.png )
+
+You will see the following screen:
+![Creating a new group](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_newgroup.png)
+
+1. Enter the name of the group, the name and email addresses of the people you want in the group, and the group type. If the people you invite don’t have a Splitwise account yet, they will receive an email with an invitation to create an account.
+2. Recommended: Click **Advanced settings** on the bottom of the screen to display the option **“Simplify group debts?”** and toggle it on if you want to use this option. This option will simplify all debt calculations in your group.
+3. Click “Save” on the bottom of the page.
+
+The group is now ready to add its first expense!
 
 # Adding expenses to Splitwise
 
