@@ -3,18 +3,15 @@ Welcome to my software documentation portfolio. In the following pages, you can 
 You can also take a look at my [sample API documentation](https://app.swaggerhub.com/apis/ANATHETECHWRITER/Sample_API/1.0.0) (in progress).
 
 # Table of Contents
-1. [Accessing the Splitwise website](#accessing-the-splitwise-website)
+1. [What is Splitwise?](#what-is-splitwise)
 2. [Creating a Splitwise account](#creating-a-splitwise-account)
-3. [Logging on to Splitwise](#logging-on-to-splitwise)
+3. [Creating a group on Splitwise](#creating-a-group-on-splitwise)
+4. [Adding expenses to Splitwise](#adding-expenses-to-splitwise)
+5. [Editing existing expenses on Splitwise](#editing-existing-expenses-on-splitwise)
+6. [Types of splits on Splitwise](#types-of-splits-on-splitwise)
 
-# Accessing the Splitwise website
-To open the Splitwise website, you will need to open an Internet browser (such as Microsoft Edge, Mozilla Firefox, or Google Chrome) first. 
-Do one of the following options:
-1. Click this [hyperlink](http://www.splitwise.com/) to go to the Splitwise website.
-2. Type [www.splitwise.com](http://www.splitwise.com/) manually in your browser bar.
-
-You will see the Splitwise home page:
-![Splitwise home page](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_beforelogin.png)
+# What is Splitwise?
+.
 
 # Creating a Splitwise account
 
@@ -29,11 +26,10 @@ To create a Splitwise account, you will need an e-mail address, and you’ll als
 5. Now, you can choose between adding your apartment or a group trip (link). You can also skip setup for now.
 ![Splitwise welcome screen](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_welcome.png)
 
-# Logging on to Splitwise
-1. Go to the [Splitwise website](http://www.splitwise.com/), [www.splitwise.com](http://www.splitwise.com/).
-2. Once you see the Splitwise website (see screenshot), click the “Log in” button on the top right side of the screen.
-![Logging on to Splitwise](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_login.png)
-3. Enter your email address and password in the corresponding fields. 
-4. Check the box under the password field (see the green checkmark on the screenshot below) to prove you’re not a robot.
-![Splitwise login captcha](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_logininterface_captcha.png)
-5. Click the “Log in” button.
+# Creating a group on Splitwise
+
+# Adding expenses to Splitwise
+
+# Editing existing expenses on Splitwise
+
+# Types of splits on Splitwise
