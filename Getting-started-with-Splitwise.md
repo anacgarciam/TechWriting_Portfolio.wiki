@@ -23,7 +23,7 @@ To create a Splitwise account, you will need an e-mail address, and you’ll als
 3. Check the box under the password field (see the red checkmark on the screenshot below) to prove you’re not a robot.
 4. Click “Sign me up!” You will see a welcome screen. You have successfully created your account.
 ![Splitwise clear captcha](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_newaccount_datasignmeup.png)
-5. Now, you can choose between adding your apartment or a group trip (link). You can also skip setup for now.
+5. Now, you can choose between [adding your apartment or a group trip](https://github.com/anacgarciam/TechWriting_Portfolio/wiki/Getting-started-with-Splitwise#creating-a-group-on-splitwise). You can also skip setup for now.
 ![Splitwise welcome screen](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_welcome.png)
 
 # Creating a group on Splitwise
