@@ -27,6 +27,10 @@ To create a Splitwise account, you will need an e-mail address, and you’ll als
 ![Splitwise welcome screen](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_welcome.png)
 
 # Creating a group on Splitwise
+If you have just created your account and have no content, you will see the following welcome screen. To start creating your group, click "Add your apartment" or "Add a group trip".
+![Splitwise welcome screen](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_welcome.png)
+
+If you already have one or more groups and wish to create a new one, https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_breakfast%20club_new%20group.png 
 
 # Adding expenses to Splitwise
 
