@@ -16,7 +16,7 @@ You can also take a look at my [sample API documentation](https://app.swaggerhub
 # Creating a Splitwise account
 
 To create a Splitwise account, you will need an e-mail address, and you’ll also have to open the Splitwise website. Once you see the Splitwise website, follow these steps:
-1. Click the “Sign up” button. There are two options: One button on the top right of the screen, and a bigger one on the lower left side. 
+1. Click the **Sign up** on the top right, or on the lower left side of the screen.
 ![Sign up on Splitwise](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_signup.png)
 2. You will see a screen where you can enter your personal information: Name, email address and password.
 ![Enter your personal details to create a Splitwise account](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_newaccount2.png)
