@@ -8,12 +8,17 @@
 
 Your computer should meet the following requirements:
 
-| Category | Requirement |
+| Option | Explanation |
 | --- | --- |
-| Processor | 1 gigahertz (GHz) or faster |
-| Memory | 4 gigabytes (GB) or greater. |
-| Storage | 64 GB or greater available disk space |
-| Graphics card | Compatible with DirectX 12 or later, with a WDDM 2.0 driver. |
+| Split equally | Each group member pays the same amount. This is the default option if you do not make any changes when you add an expense. |
+| Split by exact amounts | You can set the exact amount that each group member will pay. |
+| Split by percentages | You can set the exact percentage of the total amount that each group member will pay |
+| Split by shares | Choose how many shares of the price each group member has to pay. |
+| Split by adjustment | Use this option if you want to set how much extra money a specific group member has to pay |
+| Reimbursement | Use this option if a group member got money back and wants to split it with the rest. |
+| Itemized expense |  |
+
+More information about *Itemized expense*. In our example, our Breakfast Club enter all the items they ordered individually. They realize that Claudia hasn't touched the pastries, so she shouldn't have to pay for them, and they click on her name to exclude her from that specific expense. By doing so, even her share of the tips and taxes changes.
 
 # First steps
 This section will walk you through the first steps.
