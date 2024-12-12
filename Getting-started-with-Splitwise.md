@@ -2,6 +2,8 @@ Welcome to my software documentation portfolio. In the following pages, you can 
 
 You can also take a look at my [sample API documentation](https://app.swaggerhub.com/apis/ANATHETECHWRITER/Sample_API/1.0.0) (in progress).
 
+Disclaimer: Ana García Moreno is in no way associated with Splitwise. The information displayed here was last updated on December 2024 and might be outdated.
+
 # Table of Contents
 1. [What is Splitwise?](#what-is-splitwise)
 2. [Creating a Splitwise account](#creating-a-splitwise-account)
@@ -11,7 +13,7 @@ You can also take a look at my [sample API documentation](https://app.swaggerhub
 6. [Types of splits on Splitwise](#types-of-splits-on-splitwise)
 
 # What is Splitwise?
-.
+Splitwise is an application that calculates your and other people's share of the costs you are splitting with your friends or family members. It is available on iPhone, Android and on the Internet browser of your computer.
 
 # Creating a Splitwise account
 
@@ -57,5 +59,18 @@ You will now see the new expense and the debts will be updated.
 ![Added expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_expenseadded_circle.png)
 
 # Editing existing expenses on Splitwise
+Once you have added expenses to a group on Splitwise, you can come back to them and edit them in case you made a mistake or would like to add more information.
+1. Click the expense you want to edit and press **Edit expense**.
+![Editing an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense.png)
+2. You can now make any changes to the expense.
+It seems like our breakfast club members like to have toast every Thursday, and Jerry is always in charge of buying it, so in this example, we are going to turn this into a weekly recurring expense.
+3. Click the date of the expense.
+![Editing an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense2.png)
+A calendar will appear on the right side.
+4. Click the **Repeats** dropdown menu and choose **Weekly** or any frequency of your choice.
+![Editing the date of an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense3.png)
+5. Press the green **Save** button.
+Your expense is now updated with any change you made. In this case, we can see that this expense is now a recurring expense.
+![Expense edited successfully](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense4.png)
 
 # Types of splits on Splitwise
