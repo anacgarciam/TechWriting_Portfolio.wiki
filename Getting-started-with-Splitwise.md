@@ -65,7 +65,9 @@ Once you have added expenses to a group on Splitwise, you can come back to them 
 2. You can now make any changes to the expense.
 It seems like our breakfast club members like to have toast every Thursday, and Jerry is always in charge of buying it, so in this example, we are going to turn this into a weekly recurring expense.
 3. Click the date of the expense.
+
 ![Editing an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense2.png)
+
 A calendar will appear on the right side.
 4. Click the **Repeats** dropdown menu and choose **Weekly** or any frequency of your choice.
 ![Editing the date of an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense3.png)
