@@ -69,6 +69,7 @@ It seems like our breakfast club members like to have toast every Thursday, and 
 ![Editing an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense2.png)
 
 A calendar will appear on the right side.
+
 4. Click the **Repeats** dropdown menu and choose **Weekly** or any frequency of your choice.
 ![Editing the date of an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense3.png)
 5. Press the green **Save** button.
