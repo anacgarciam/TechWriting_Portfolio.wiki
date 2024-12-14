@@ -92,6 +92,7 @@ Your expense is now updated with any change you made. In this case, we can see t
 # What are itemized expenses?
 Splitwise allows you to split your expenses in many different ways. The most detailed way is the itemized expense. This option allows you to break down the total amount into different items. You can also add taxes or tips, or exclude someone from a specific expense.
 In our example, our Breakfast Club enter all the items they ordered individually. They also include 6.5% in taxes and 18% in tips.
+
 ![Itemized expense for breakfast club](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_itemizedexpense12.png)
 
 However, they realize that Claudia hasn't touched the pastries, so she shouldn't have to pay for them. They click on her $6.67 share of the pastries to exclude her from that specific expense. By doing so, even her share of the tips and taxes changes:
