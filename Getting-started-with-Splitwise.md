@@ -4,7 +4,7 @@ You can also take a look at my [sample API documentation](https://app.swaggerhub
 
 Disclaimer: Ana García Moreno is in no way associated with Splitwise. The information displayed here was last updated on December 2024 and might be outdated.
 
-# Table of Contents
+# Table of contents
 1. [What is Splitwise?](#what-is-splitwise)
 2. [Creating a Splitwise account](#creating-a-splitwise-account)
 3. [Creating a group on Splitwise](#creating-a-group-on-splitwise)
