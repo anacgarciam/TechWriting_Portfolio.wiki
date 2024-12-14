@@ -11,6 +11,7 @@ Disclaimer: Ana García Moreno is in no way associated with Splitwise. The infor
 4. [Adding expenses to Splitwise](#adding-expenses-to-splitwise)
 5. [Editing existing expenses on Splitwise](#editing-existing-expenses-on-splitwise)
 6. [Types of splits on Splitwise](#types-of-splits-on-splitwise)
+7. [What are itemized expenses?](#what-are-itemized-expenses)
 
 # What is Splitwise?
 Splitwise is an application that calculates your and other people's share of any costs you want to split with your friends or family members. For example, it can help you keep track of your shared expenses with your roommates or on group trips. Splitwise is available as an iPhone or Android app, and on the Internet browser of your computer.
@@ -86,9 +87,10 @@ Your expense is now updated with any change you made. In this case, we can see t
 | Split by shares | Choose how many shares of the price each group member has to pay. |
 | Split by adjustment | Use this option if you want to set how much extra money a specific group member has to pay |
 | Reimbursement | Use this option if a group member got money back and wants to split it with the rest. |
-| Itemized expense |  |
+| Itemized expense | This option allows you to break down the total amount into different items. You can also add taxes or tips, or exclude someone from a specific expense. [See more information about itemized expenses](https://github.com/anacgarciam/TechWriting_Portfolio/wiki/What-are-itemized-expenses#what-are-itemized-expenses) |
 
-More information about **Itemized expense**. In our example, our Breakfast Club enter all the items they ordered individually. They also include 6.5% in taxes and 18% in tips.
+# What are itemized expenses?
+In our example, our Breakfast Club enter all the items they ordered individually. They also include 6.5% in taxes and 18% in tips.
 ![Itemized expense for breakfast club](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_itemizedexpense12.png)
 However, they realize that Claudia hasn't touched the pastries, so she shouldn't have to pay for them. They click on her $6.67 share of the pastries to exclude her from that specific expense. By doing so, even her share of the tips and taxes changes:
 ![Itemized expenses are very customizable](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_itemizedexpense2Claudiadidnotwantpastries2.png)
