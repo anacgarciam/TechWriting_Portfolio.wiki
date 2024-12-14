@@ -70,7 +70,7 @@ It seems like our breakfast club members like to have toast every Thursday, and 
 
 A calendar will appear on the right side.
 
-4. Click the **Repeats** dropdown menu and choose **Weekly** or any frequency of your choice.
+4. Click the **Repeats** dropdown menu and choose **Weekly** or any other frequency.
 ![Editing the date of an expense](https://github.com/anacgarciam/TechWriting_Portfolio/blob/main/Splitwise_editexpense3.png)
 5. Press the green **Save** button.
 Your expense is now updated with any change you made. In this case, we can see that this expense is now a recurring expense.
