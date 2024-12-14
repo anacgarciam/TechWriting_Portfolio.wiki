@@ -13,7 +13,7 @@ Disclaimer: Ana García Moreno is in no way associated with Splitwise. The infor
 6. [Types of splits on Splitwise](#types-of-splits-on-splitwise)
 
 # What is Splitwise?
-Splitwise is an application that calculates your and other people's share of the costs you are splitting with your friends or family members. It is available on iPhone, Android and on the Internet browser of your computer.
+Splitwise is an application that calculates your and other people's share of any costs you want to split with your friends or family members. For example, it can help you keep track of your shared expenses with your roommates or on group trips. Splitwise is available as an iPhone or Android app, and on the Internet browser of your computer.
 
 # Creating a Splitwise account
 
