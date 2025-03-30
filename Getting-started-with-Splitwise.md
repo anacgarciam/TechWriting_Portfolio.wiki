@@ -1,6 +1,4 @@
-Welcome to my software documentation portfolio. In the following pages, you can read my sample documentation for the browser version of Splitwise. Feel free to [contact me](mailto:anathetechwriter@gmail.com)!
-
-You can also take a look at my [sample API documentation](https://app.swaggerhub.com/apis/ANATHETECHWRITER/Sample_API/1.0.0) (in progress).
+Welcome to my software documentation portfolio. In the following pages, you can read my sample documentation for the browser version of Splitwise. Feel free to [contact me](mailto:anacgarciamoreno@gmail.com)!
 
 Disclaimer: Ana García Moreno is in no way associated with Splitwise. The information displayed here was last updated on December 2024 and might be outdated.
 
